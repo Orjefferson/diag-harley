@@ -217,4 +217,4 @@ Ajustem nomes A–D aos integrantes reais.
 2. **A frase vira sinais; as regras viram diagnóstico.**  
 3. **Pergunta Sim/Não também nasce do Prolog**, não de um if solto no React.  
 4. **Gravidade alta** (óleo, freio mole…) → aviso para parar a moto.  
-5. Sistema especialista clássico: **conhecimento explícito**, não rede neural.
+5. Sistema especialista clássico: **conhecimento explícito em regras**, sem aprendizado automático.
