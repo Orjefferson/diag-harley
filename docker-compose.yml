@@ -1,0 +1,23 @@
+# DiagHarley — sobe API (Python+Prolog) e UI (React via nginx)
+services:
+  backend:
+    build:
+      context: ./backend
+    container_name: diagharley-backend
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        # vazio = browser chama /saude e /sessoes no mesmo host (proxy nginx)
+        VITE_API_URL: ""
+    container_name: diagharley-frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
